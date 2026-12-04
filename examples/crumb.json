@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "IB-2A93A5C2",
+  "params": {
+    "seed": "crumb",
+    "mode": "controlled",
+    "industry": "finance",
+    "audience": "collectors",
+    "object": "crumb",
+    "absurdity": 75,
+    "luxury": 65,
+    "viability": 35,
+    "brief": "",
+    "revision": 0,
+    "variants": {
+      "name": 0,
+      "tagline": 0,
+      "identity": 0,
+      "campaign": 0,
+      "products": 0
+    }
+  },
+  "name": "CRUMB / 00",
+  "tagline": "For those who demand the unnecessary.",
+  "industry": "Private banking",
+  "audience": "Collectors of insignificant objects",
+  "subject": "Toast crumbs",
+  "concept": "A fictional private banking brand built around toast crumbs, created for collectors of insignificant objects. It treats the overlooked evidence of everyday life as a deliberate source of value.",
+  "story": "It began when an unnamed creative director noticed that toast crumbs had received absolutely none of the attention lavished on the private banking industry. A small institution was founded to correct this largely unrequested injustice. Its first rule: never apologize for taking a peculiar idea seriously.",
+  "problem": "a reason to value what others discard",
+  "proposition": "For collectors of insignificant objects, CRUMB / 00 offers a membership account that focuses on making uncertainty feel expensive.",
+  "positioning": "Unlike conventional private banking brands, CRUMB / 00 uses toast crumbs as a signature metaphor and makes a reason to value what others discard central to the experience.",
+  "personality": [
+    "reverent",
+    "cultivated",
+    "absurdly sincere"
+  ],
+  "archetypes": [
+    "The Ruler",
+    "The Jester"
+  ],
+  "identity": {
+    "palette": [
+      "#B59C63",
+      "#F0DCAF",
+      "#B37372",
+      "#F7EDE1",
+      "#252120"
+    ],
+    "primary": "#B59C63",
+    "style": "Utility modernism",
+    "display": "Arial, sans-serif",
+    "body": "Courier New, monospace",
+    "art": "Flat colour, modular diagrams, precise geometry and spare product photography.",
+    "layout": "bold sans-serif wordmark paired with modular symbols",
+    "motif": "dots",
+    "angle": 30
+  },
+  "products": [
+    {
+      "name": "The Crumb Protocol",
+      "description": "The flagship membership account, presented as a conceptual interpretation of toast crumbs.",
+      "price": 18
+    },
+    {
+      "name": "Crumb Field Notes",
+      "description": "A small collectible documenting the world of CRUMB / 00.",
+      "price": 8
+    },
+    {
+      "name": "Crumb After Hours",
+      "description": "A limited-edition extension exploring the brand’s more unconventional side.",
+      "price": 25
+    }
+  ],
+  "packaging": "A embossed account folio using #B59C63 and #F0DCAF, with a numbered edition mark, a prominent emblem and deliberately spare copy. All product imagery is conceptual.",
+  "campaign": {
+    "title": "THE CRUMB STANDARD",
+    "headline": "Some things deserve a second look.",
+    "activation": "Stage a fictional installation devoted to toast crumbs; invite visitors to document their own reinterpretations.",
+    "social": "#CrumbStandard — ask your audience what else deserves an absurdly serious rebrand."
+  },
+  "voice": {
+    "do": "Speak with a reverent, confident voice. Treat the metaphor sincerely.",
+    "dont": "Do not explain every joke or make real-world efficacy claims.",
+    "sample": "We spent far too long considering toast crumbs. You are welcome."
+  },
+  "competitors": [
+    {
+      "name": "Standard & Unremarkable",
+      "position": "The conventional incumbent: safe, familiar, reassuring."
+    },
+    {
+      "name": "Crumb Alternative",
+      "position": "The niche challenger: functional, inexpensive and slightly less theatrical."
+    }
+  ],
+  "business": {
+    "customer": "collectors of insignificant objects",
+    "model": "subscription and advisory",
+    "price": 18,
+    "viability": "Speculative satire; not a validated opportunity",
+    "test": "Offer a clearly labelled concept landing page to collectors of insignificant objects. Measure sign-ups before manufacturing anything.",
+    "risks": "Unproven demand, trademark clearance, fulfilment costs and category-specific safety or legal requirements.",
+    "extension": "A collaboration with independent artists to reinterpret toast crumbs."
+  },
+  "pitch": "CRUMB / 00 reframes toast crumbs through private banking. Our proposed first audience is collectors of insignificant objects. We would test willingness to pay at $18 through subscription and advisory. No sales, traction, or investor returns are implied.",
+  "score": {
+    "novelty": 81,
+    "coherence": 84,
+    "plausibility": 41
+  },
+  "challenge": "Design a membership account for collectors of insignificant objects using toast crumbs as the core metaphor. Keep it utility modernism and avoid explaining the joke."
+}

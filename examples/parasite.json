@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "IB-997366F6",
+  "params": {
+    "seed": "parasite",
+    "mode": "controlled",
+    "industry": "hospitality",
+    "audience": "plants",
+    "object": "parasite",
+    "absurdity": 75,
+    "luxury": 65,
+    "viability": 35,
+    "brief": "",
+    "revision": 0,
+    "variants": {
+      "name": 0,
+      "tagline": 0,
+      "identity": 0,
+      "campaign": 0,
+      "products": 0
+    }
+  },
+  "name": "PARASITE CLUB",
+  "tagline": "Unreasonably serious about parasitic plants.",
+  "industry": "Boutique hospitality",
+  "audience": "Overachieving houseplants",
+  "subject": "Parasitic plants",
+  "concept": "A fictional boutique hospitality brand built around parasitic plants, created for overachieving houseplants. It treats an unapologetic dependence on a host as a deliberate source of value.",
+  "story": "It began when an unnamed creative director noticed that parasitic plants had received absolutely none of the attention lavished on the boutique hospitality industry. A small institution was founded to correct this largely unrequested injustice. Its first rule: never apologize for taking a peculiar idea seriously.",
+  "problem": "recognition for growing under pressure",
+  "proposition": "For overachieving houseplants, PARASITE CLUB offers a experience pass that focuses on making belonging tangible.",
+  "positioning": "Unlike conventional boutique hospitality brands, PARASITE CLUB uses parasitic plants as a signature metaphor and makes recognition for growing under pressure central to the experience.",
+  "personality": [
+    "earnest",
+    "cultivated",
+    "absurdly sincere"
+  ],
+  "archetypes": [
+    "The Ruler",
+    "The Jester"
+  ],
+  "identity": {
+    "palette": [
+      "#661E24",
+      "#BDBCDE",
+      "#B59C63",
+      "#EBB9BA",
+      "#F7EDE1"
+    ],
+    "primary": "#661E24",
+    "style": "Editorial restraint",
+    "display": "Helvetica Neue, Helvetica, Arial, sans-serif",
+    "body": "Arial, sans-serif",
+    "art": "Hard directional light, generous negative space and tightly cropped still lifes.",
+    "layout": "restrained grotesque wordmark with small technical annotations",
+    "motif": "orbit",
+    "angle": 45
+  },
+  "products": [
+    {
+      "name": "The Parasite Protocol",
+      "description": "The flagship experience pass, presented as a conceptual interpretation of parasitic plants.",
+      "price": 85
+    },
+    {
+      "name": "Parasite Field Notes",
+      "description": "A small collectible documenting the world of PARASITE CLUB.",
+      "price": 24
+    },
+    {
+      "name": "Parasite After Hours",
+      "description": "A limited-edition extension exploring the brand’s more unconventional side.",
+      "price": 119
+    }
+  ],
+  "packaging": "A brass-edged membership card using #661E24 and #BDBCDE, with a numbered edition mark, a prominent emblem and deliberately spare copy. All product imagery is conceptual.",
+  "campaign": {
+    "title": "PLEASE DO NOT OVERTHINK THIS",
+    "headline": "For a select few, and several others.",
+    "activation": "Stage a fictional pop-up devoted to parasitic plants; invite visitors to document their own reinterpretations.",
+    "social": "#ParasiteStandard — ask your audience what else deserves an absurdly serious rebrand."
+  },
+  "voice": {
+    "do": "Speak with a earnest, confident voice. Treat the metaphor sincerely.",
+    "dont": "Do not explain every joke or make real-world efficacy claims.",
+    "sample": "We spent far too long considering parasitic plants. You are welcome."
+  },
+  "competitors": [
+    {
+      "name": "The Familiar Hotel",
+      "position": "The conventional incumbent: safe, familiar, reassuring."
+    },
+    {
+      "name": "Parasite Alternative",
+      "position": "The niche challenger: functional, inexpensive and slightly less theatrical."
+    }
+  ],
+  "business": {
+    "customer": "human enthusiasts of overachieving houseplants",
+    "model": "ticketed pop-ups",
+    "price": 85,
+    "viability": "Speculative satire; not a validated opportunity",
+    "test": "Offer a clearly labelled concept landing page to human enthusiasts of overachieving houseplants. Measure sign-ups before manufacturing anything.",
+    "risks": "Unproven demand, trademark clearance, fulfilment costs and category-specific safety or legal requirements.",
+    "extension": "A collaboration with independent artists to reinterpret parasitic plants."
+  },
+  "pitch": "PARASITE CLUB reframes parasitic plants through boutique hospitality. Our proposed first audience is human enthusiasts of overachieving houseplants. We would test willingness to pay at $85 through ticketed pop-ups. No sales, traction, or investor returns are implied.",
+  "score": {
+    "novelty": 81,
+    "coherence": 84,
+    "plausibility": 41
+  },
+  "challenge": "Design a experience pass for overachieving houseplants using parasitic plants as the core metaphor. Keep it editorial restraint and avoid explaining the joke."
+}

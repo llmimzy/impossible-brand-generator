@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "id": "IB-0D7DE888",
+  "params": {
+    "seed": "inert",
+    "mode": "controlled",
+    "industry": "wellness",
+    "audience": "robots",
+    "object": "dust",
+    "absurdity": 75,
+    "luxury": 65,
+    "viability": 35,
+    "brief": "",
+    "revision": 0,
+    "variants": {
+      "name": 0,
+      "tagline": 0,
+      "identity": 0,
+      "campaign": 0,
+      "products": 0
+    }
+  },
+  "name": "INERT SANCTUARY",
+  "tagline": "An essential luxury for a completely avoidable problem.",
+  "industry": "Wellness retreats",
+  "audience": "Emotionally exhausted robots",
+  "subject": "Domestic dust",
+  "concept": "A fictional wellness retreats brand built around domestic dust, created for emotionally exhausted robots. It treats the accumulated texture of passing time as a deliberate source of value.",
+  "story": "It began when an unnamed creative director noticed that domestic dust had received absolutely none of the attention lavished on the wellness retreats industry. A small institution was founded to correct this largely unrequested injustice. Its first rule: never apologize for taking a peculiar idea seriously.",
+  "problem": "permission to stop optimizing",
+  "proposition": "For emotionally exhausted robots, INERT SANCTUARY offers a guided ritual kit that focuses on restoring a sense of ceremony.",
+  "positioning": "Unlike conventional wellness retreats brands, INERT SANCTUARY uses domestic dust as a signature metaphor and makes permission to stop optimizing central to the experience.",
+  "personality": [
+    "deadpan",
+    "cultivated",
+    "absurdly sincere"
+  ],
+  "archetypes": [
+    "The Jester"
+  ],
+  "identity": {
+    "palette": [
+      "#685D56",
+      "#B37372",
+      "#F7EDE1",
+      "#B59C63",
+      "#252120"
+    ],
+    "primary": "#685D56",
+    "style": "Utility modernism",
+    "display": "Arial, sans-serif",
+    "body": "Courier New, monospace",
+    "art": "Flat colour, modular diagrams, precise geometry and spare product photography.",
+    "layout": "bold sans-serif wordmark paired with modular symbols",
+    "motif": "dots",
+    "angle": 15
+  },
+  "products": [
+    {
+      "name": "Inert guided ritual kit",
+      "description": "The flagship guided ritual kit, presented as a conceptual interpretation of domestic dust.",
+      "price": 64
+    },
+    {
+      "name": "Inert Field Notes",
+      "description": "A small collectible documenting the world of INERT SANCTUARY.",
+      "price": 18
+    },
+    {
+      "name": "Inert After Hours",
+      "description": "A limited-edition extension exploring the brand’s more unconventional side.",
+      "price": 90
+    }
+  ],
+  "packaging": "A linen-wrapped box using #685D56 and #B37372, with a numbered edition mark, a prominent emblem and deliberately spare copy. All product imagery is conceptual.",
+  "campaign": {
+    "title": "PLEASE DO NOT OVERTHINK THIS",
+    "headline": "Some things deserve a second look.",
+    "activation": "Stage a fictional installation devoted to domestic dust; invite visitors to document their own reinterpretations.",
+    "social": "#InertStandard — ask your audience what else deserves an absurdly serious rebrand."
+  },
+  "voice": {
+    "do": "Speak with a deadpan, confident voice. Treat the metaphor sincerely.",
+    "dont": "Do not explain every joke or make real-world efficacy claims.",
+    "sample": "We spent far too long considering domestic dust. You are welcome."
+  },
+  "competitors": [
+    {
+      "name": "The Quiet Collective",
+      "position": "The conventional incumbent: safe, familiar, reassuring."
+    },
+    {
+      "name": "Inert Alternative",
+      "position": "The niche challenger: functional, inexpensive and slightly less theatrical."
+    }
+  ],
+  "business": {
+    "customer": "human enthusiasts of emotionally exhausted robots",
+    "model": "direct-to-consumer rituals",
+    "price": 64,
+    "viability": "Speculative satire; not a validated opportunity",
+    "test": "Offer a clearly labelled concept landing page to human enthusiasts of emotionally exhausted robots. Measure sign-ups before manufacturing anything.",
+    "risks": "Unproven demand, trademark clearance, fulfilment costs and category-specific safety or legal requirements.",
+    "extension": "A collaboration with independent artists to reinterpret domestic dust."
+  },
+  "pitch": "INERT SANCTUARY reframes domestic dust through wellness retreats. Our proposed first audience is human enthusiasts of emotionally exhausted robots. We would test willingness to pay at $64 through direct-to-consumer rituals. No sales, traction, or investor returns are implied.",
+  "score": {
+    "novelty": 81,
+    "coherence": 84,
+    "plausibility": 41
+  },
+  "challenge": "Design a guided ritual kit for emotionally exhausted robots using domestic dust as the core metaphor. Keep it utility modernism and avoid explaining the joke."
+}

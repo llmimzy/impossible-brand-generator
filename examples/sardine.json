@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "IB-8916E430",
+  "params": {
+    "seed": "sardine",
+    "mode": "controlled",
+    "industry": "luxury",
+    "audience": "pigeons",
+    "object": "sardine",
+    "absurdity": 75,
+    "luxury": 90,
+    "viability": 35,
+    "brief": "",
+    "revision": 0,
+    "variants": {
+      "name": 0,
+      "tagline": 0,
+      "identity": 0,
+      "campaign": 0,
+      "products": 0
+    }
+  },
+  "name": "SARDINE / 99",
+  "tagline": "An essential luxury for a completely avoidable problem.",
+  "industry": "Luxury fragrance",
+  "audience": "Urban pigeons",
+  "subject": "Tinned sardines",
+  "concept": "A fictional luxury fragrance brand built around tinned sardines, created for urban pigeons. It treats a compact, unexpected kind of prestige as a deliberate source of value.",
+  "story": "It began when an unnamed creative director noticed that tinned sardines had received absolutely none of the attention lavished on the luxury fragrance industry. A small institution was founded to correct this largely unrequested injustice. Its first rule: never apologize for taking a peculiar idea seriously.",
+  "problem": "a place in a city designed for everyone else",
+  "proposition": "For urban pigeons, SARDINE / 99 offers a eau de parfum that focuses on turning the everyday into a ritual.",
+  "positioning": "Unlike conventional luxury fragrance brands, SARDINE / 99 uses tinned sardines as a signature metaphor and makes a place in a city designed for everyone else central to the experience.",
+  "personality": [
+    "imperious",
+    "cultivated",
+    "absurdly sincere"
+  ],
+  "archetypes": [
+    "The Outlaw",
+    "The Jester"
+  ],
+  "identity": {
+    "palette": [
+      "#661E24",
+      "#F0DCAF",
+      "#7F9AAC",
+      "#F7EDE1",
+      "#252120"
+    ],
+    "primary": "#661E24",
+    "style": "Retro institutional",
+    "display": "Courier New, monospace",
+    "body": "Georgia, serif",
+    "art": "Archival stamps, paper grain, specimen photography and numbered editions.",
+    "layout": "typewriter lettering with cataloguing marks",
+    "motif": "fish",
+    "angle": 0
+  },
+  "products": [
+    {
+      "name": "The Sardine Protocol",
+      "description": "The flagship eau de parfum, presented as a conceptual interpretation of tinned sardines.",
+      "price": 125
+    },
+    {
+      "name": "Sardine Field Notes",
+      "description": "A small collectible documenting the world of SARDINE / 99.",
+      "price": 35
+    },
+    {
+      "name": "Sardine After Hours",
+      "description": "A limited-edition extension exploring the brand’s more unconventional side.",
+      "price": 175
+    }
+  ],
+  "packaging": "A numbered glass flacon using #661E24 and #F0DCAF, with a numbered edition mark, a prominent emblem and deliberately spare copy. All product imagery is conceptual.",
+  "campaign": {
+    "title": "THE ART OF BEING OVERLOOKED",
+    "headline": "Some things deserve a second look.",
+    "activation": "Stage a fictional installation devoted to tinned sardines; invite visitors to document their own reinterpretations.",
+    "social": "#SardineStandard — ask your audience what else deserves an absurdly serious rebrand."
+  },
+  "voice": {
+    "do": "Speak with a imperious, confident voice. Treat the metaphor sincerely.",
+    "dont": "Do not explain every joke or make real-world efficacy claims.",
+    "sample": "We spent far too long considering tinned sardines. You are welcome."
+  },
+  "competitors": [
+    {
+      "name": "The Ordinary Extravagance",
+      "position": "The conventional incumbent: safe, familiar, reassuring."
+    },
+    {
+      "name": "Sardine Alternative",
+      "position": "The niche challenger: functional, inexpensive and slightly less theatrical."
+    }
+  ],
+  "business": {
+    "customer": "human enthusiasts of urban pigeons",
+    "model": "appointment-only counter",
+    "price": 125,
+    "viability": "Speculative satire; not a validated opportunity",
+    "test": "Offer a clearly labelled concept landing page to human enthusiasts of urban pigeons. Measure sign-ups before manufacturing anything.",
+    "risks": "Unproven demand, trademark clearance, fulfilment costs and category-specific safety or legal requirements.",
+    "extension": "A collaboration with independent artists to reinterpret tinned sardines."
+  },
+  "pitch": "SARDINE / 99 reframes tinned sardines through luxury fragrance. Our proposed first audience is human enthusiasts of urban pigeons. We would test willingness to pay at $125 through appointment-only counter. No sales, traction, or investor returns are implied.",
+  "score": {
+    "novelty": 81,
+    "coherence": 88,
+    "plausibility": 41
+  },
+  "challenge": "Design a eau de parfum for urban pigeons using tinned sardines as the core metaphor. Keep it retro institutional and avoid explaining the joke."
+}
